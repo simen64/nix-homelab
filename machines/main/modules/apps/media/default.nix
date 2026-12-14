@@ -5,6 +5,7 @@
     ./seerr.nix
     ./qbittorrent.nix
     ./scanning.nix
+    ./upload.nix
   ];
 
   # Shared group so the downloader, Radarr, Sonarr and Jellyfin can all read/write the library.
