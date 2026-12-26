@@ -36,7 +36,6 @@ in {
         extraDomainNames = ["*.simenmo.com"];
         dnsProvider = "hetzner";
         dnsResolver = "hydrogen.ns.hetzner.com:53";
-        dnsPropagationCheck = true;
         environmentFile = config.clan.core.vars.generators.hetzner-dns-api-key.files.hetzner-dns-api-key.path;
       };
     };
